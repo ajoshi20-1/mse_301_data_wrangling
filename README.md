@@ -1,1 +1,2 @@
-# mse_301_data_wrangling
+# This repository includes the code used to do the MSE 301 Data Wrangling of Carbon Fiber Mechanical Testing project.
+# Included in this repository are two workflows: "project_draft_script.py" which includes the data analysis for the computation of each mechanical property over all datasets, and "confint_data_wrangling.py" which computes mean and variance for each property and computes confidence intervals on those.
